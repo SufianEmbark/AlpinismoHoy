@@ -7,6 +7,7 @@ type DatosPrevistos struct {
 	humedadRelativa           float64
 	probabilidadPrecipitacion float64
 	cotaNieve                 float64
+	viento                    float64
 }
 
 type ProbabilidadPrecipitacionFueraDeRangoError struct {
