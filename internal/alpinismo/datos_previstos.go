@@ -17,3 +17,11 @@ type ProbabilidadPrecipitacionFueraDeRangoError struct {
 func (probabilidad *ProbabilidadPrecipitacionFueraDeRangoError) Error() string {
 	return fmt.Sprintf("la probabilidad de precipitación es %v %% y tiene que estar entre 0 y 100", probabilidad.Probabilidad)
 }
+
+type VientoNegativoError struct {
+	Viento float64
+}
+
+func (viento *VientoNegativoError) Error() string {
+	return fmt.Sprintf("la velocidad del viento es %v km/h y no puede ser negativa", viento.Viento)
+}
