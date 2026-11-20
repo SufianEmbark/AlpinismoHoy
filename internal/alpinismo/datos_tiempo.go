@@ -3,20 +3,9 @@ package alpinismo
 import "fmt"
 
 type DatosTiempo struct {
-	temperatura       float64
-	temperaturaMaxima float64
-	temperaturaMinima float64
-	precipitacion     float64
-	humedadRelativa   float64
-}
-
-type MinimaMayorQueMaximaError struct {
-	Minima float64
-	Maxima float64
-}
-
-func (e *MinimaMayorQueMaximaError) Error() string {
-	return fmt.Sprintf("la temperatura mínima es %v y no puede ser mayor que la máxima, que es %v", e.Minima, e.Maxima)
+	temperatura     float64
+	precipitacion   float64
+	humedadRelativa float64
 }
 
 type PrecipitacionNegativaError struct {
