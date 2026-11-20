@@ -5,7 +5,7 @@ import "fmt"
 type Cumbre struct {
 	altitud                float64
 	estaciones             map[string]Estacion
-	datosTiempo            map[string]map[Hora]DatosTiempo
+	datosMedidos           map[string]map[Hora]DatosMedidos
 	coberturaNieveSatelite map[Dia]float64
 }
 

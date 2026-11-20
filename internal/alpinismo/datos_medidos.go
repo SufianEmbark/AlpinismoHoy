@@ -2,7 +2,7 @@ package alpinismo
 
 import "fmt"
 
-type DatosTiempo struct {
+type DatosMedidos struct {
 	temperatura     float64
 	precipitacion   float64
 	humedadRelativa float64
