@@ -6,6 +6,7 @@ type Cumbre struct {
 	altitud                float64
 	estacion               Estacion
 	datosMedidos           map[Hora]DatosMedidos
+	datosPrevistos         map[Hora]DatosPrevistos
 	coberturaNieveSatelite map[Dia]float64
 }
 
