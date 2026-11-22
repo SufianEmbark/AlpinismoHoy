@@ -12,6 +12,6 @@ type PrecipitacionNegativaError struct {
 	Precipitacion float64
 }
 
-func (e *PrecipitacionNegativaError) Error() string {
-	return fmt.Sprintf("la precipitación es %v y no puede ser negativa", e.Precipitacion)
+func (precipitacion *PrecipitacionNegativaError) Error() string {
+	return fmt.Sprintf("la precipitación es %v y no puede ser negativa", precipitacion.Precipitacion)
 }
