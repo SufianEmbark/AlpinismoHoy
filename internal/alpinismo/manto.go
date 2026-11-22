@@ -5,6 +5,7 @@ import "fmt"
 type Manto struct {
 	porcentaje float64
 	espesor    float64
+	tipo       TipoNieve
 }
 
 type CoberturaNieveFueraDeRangoError struct {
