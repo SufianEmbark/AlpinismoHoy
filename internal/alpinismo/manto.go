@@ -14,3 +14,11 @@ type CoberturaNieveFueraDeRangoError struct {
 func (cobertura *CoberturaNieveFueraDeRangoError) Error() string {
 	return fmt.Sprintf("la cobertura de nieve es %v %% y tiene que estar entre 0 y 100", cobertura.Cobertura)
 }
+
+type EspesorNegativoError struct {
+	Espesor float64
+}
+
+func (espesor *EspesorNegativoError) Error() string {
+	return fmt.Sprintf("el espesor del manto es %v cm y no puede ser negativo", espesor.Espesor)
+}
