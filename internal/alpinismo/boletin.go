@@ -1,7 +1,8 @@
 package alpinismo
 
 type Boletin struct {
-	datosMedidos   map[Cumbre]map[Hora]DatosMedidos
-	datosPrevistos map[Cumbre]map[Hora]DatosPrevistos
-	manto          map[Cumbre]map[Dia]Manto
+	cumbres        map[string]Cumbre
+	datosMedidos   map[string]map[Hora]DatosMedidos
+	datosPrevistos map[string]map[Hora]DatosPrevistos
+	manto          map[string]map[Dia]Manto
 }
