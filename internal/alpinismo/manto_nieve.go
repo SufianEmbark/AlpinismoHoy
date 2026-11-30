@@ -2,7 +2,7 @@ package alpinismo
 
 import "fmt"
 
-type Manto struct {
+type MantoNieve struct {
 	porcentaje float64
 	espesor    float64
 	tipo       TipoNieve
