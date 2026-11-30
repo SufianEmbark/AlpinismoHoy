@@ -5,5 +5,5 @@ type Boletin struct {
 	estaciones                map[string]Estacion
 	datosMedidosPorEstacion   map[string]map[Hora]DatosMedidos
 	datosPrevistosPorEstacion map[string]map[Hora]DatosPrevistos
-	manto                     map[string]map[Dia]Manto
+	mantoPorCumbre            map[string]map[Dia]Manto
 }
