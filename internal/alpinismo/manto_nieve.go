@@ -3,9 +3,9 @@ package alpinismo
 import "fmt"
 
 type MantoNieve struct {
-	porcentaje float64
-	espesor    float64
-	tipo       TipoNieve
+	porcentajeCubierto float64
+	espesor            float64
+	tipo               TipoNieve
 }
 
 type CoberturaNieveFueraDeRangoError struct {
