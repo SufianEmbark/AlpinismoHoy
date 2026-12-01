@@ -1,6 +1,6 @@
 package alpinismo
 
-type Estacion struct {
+type EstacionMeteorologica struct {
 	nombre  string
 	altitud float64
 }
