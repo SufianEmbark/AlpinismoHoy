@@ -1,6 +1,6 @@
 package alpinismo
 
-type Cumbre struct {
+type CumbreMontana struct {
 	altitud        float64
 	codigoEstacion string
 }
