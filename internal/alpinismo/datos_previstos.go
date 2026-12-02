@@ -10,14 +10,6 @@ type DatosPrevistos struct {
 	velocidadViento           float64
 }
 
-type ProbabilidadPrecipitacionFueraDeRangoError struct {
-	Probabilidad float64
-}
-
-func (probabilidad *ProbabilidadPrecipitacionFueraDeRangoError) Error() string {
-	return fmt.Sprintf("la probabilidad de precipitación es %v %% y tiene que estar entre 0 y 100", probabilidad.Probabilidad)
-}
-
 type VientoNegativoError struct {
 	Viento float64
 }
